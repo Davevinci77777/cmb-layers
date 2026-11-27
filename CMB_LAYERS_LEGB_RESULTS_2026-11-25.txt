@@ -1,0 +1,4 @@
+DATA: variance=1.075938e-06 skew=-0.0406 kurtosis=-0.0397
+null variance (n=1000): median=1.154798e-06 99.7% interval [1.000524e-06, 1.398773e-06]
+data variance percentile: 9.10
+VERDICT: FAIL
